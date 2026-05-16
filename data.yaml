@@ -1,0 +1,6 @@
+train: c:\users\mohan sami\onedrive\desktop\traffic_ai\parking_dataset\train\images
+val:   c:\users\mohan sami\onedrive\desktop\traffic_ai\parking_dataset\valid\images
+test:  c:\users\mohan sami\onedrive\desktop\traffic_ai\parking_dataset\test\images
+
+nc: 2
+names: ['Legalparking', 'illegalparking']
